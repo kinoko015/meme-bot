@@ -15,7 +15,7 @@ logger = logging.getLogger(__name__)
 
 TOKEN = "9187692094:AAExp-I_p96l__ur5U-k1qxoILxSn9Ff3r4"
 OWNER_ID = 911446628
-GROUP_ID = -5573224447
+GROUP_ID = -1005957833742
 
 # --- НАСТРОЙКИ ПРОКСИ / VPN ---
 # Если не работает без VPN, раскомментируй строку ниже и вставь свой прокси из VPN-клиента
