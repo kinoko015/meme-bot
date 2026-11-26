@@ -83,9 +83,9 @@ async def photo_from_owner(message: types.Message):
     save(GROUP_ID, message.photo[-1].file_id)
     await message.answer("Добавила в коллекцию ✅")
 
-@dp.message(F.photo, F.chat.type.in_({"group", "supergroup"}))
-async def photo_from_group(message: types.Message):
-    save(message.chat.id, message.photo[-1].file_id)
+#@dp.message(F.photo, F.chat.type.in_({"group", "supergroup"}))
+#async def photo_from_group(message: types.Message):
+   # save(message.chat.id, message.photo[-1].file_id)
 
 # --- ФОНОВАЯ ЗАДАЧА ---
 
